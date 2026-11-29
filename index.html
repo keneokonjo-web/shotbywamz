@@ -23,7 +23,7 @@
 }
 /* ---------- three gallery cards ---------- */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.7rem,1.4vw,1.2rem);padding:clamp(1.6rem,3vw,2.6rem) var(--pad) 0}
-.card{position:relative;display:block;aspect-ratio:3/4.2;overflow:hidden;background:#161616}
+.card{position:relative;display:block;aspect-ratio:3/4.2;overflow:hidden;background:#cbbd98}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .6s}
 .card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 100%);pointer-events:none}
 .card:hover img,.card:focus-visible img{transform:scale(1.05)}
@@ -34,8 +34,8 @@
 .card .go .arr{width:.9em;height:.9em;animation:nudge 3.2s ease-in-out infinite}
 .card:nth-child(2) .go .arr{animation-delay:.5s}.card:nth-child(3) .go .arr{animation-delay:1s}
 @keyframes nudge{0%,55%,100%{transform:translate(0,0)}75%{transform:translate(4px,-4px)}}
-.card:hover .go,.card:focus-visible .go{color:var(--accent)}
-.card .tag{position:absolute;left:clamp(.9rem,1.6vw,1.5rem);top:clamp(.9rem,1.6vw,1.5rem);z-index:2;background:var(--accent);color:#111;padding:.35rem .6rem}
+.card .row{color:#fff}.card:hover .go,.card:focus-visible .go{color:var(--bg)}
+.card .tag{position:absolute;left:clamp(.9rem,1.6vw,1.5rem);top:clamp(.9rem,1.6vw,1.5rem);z-index:2;background:var(--accent);color:var(--bg);padding:.35rem .6rem}
 @media(max-width:760px){
  .cards{grid-template-columns:1fr;gap:.8rem}
  .card{aspect-ratio:4/5}

@@ -7,7 +7,7 @@
 <meta name="description" content="Wamz's Wall — a personal portrait project by Wamz. Coming December 2026.">
 <link rel="stylesheet" href="site.css">
 <style>
-.status{display:inline-block;background:var(--accent);color:#111;padding:.5rem .8rem;margin-bottom:1.2rem}
+.status{display:inline-block;background:var(--accent);color:var(--bg);padding:.5rem .8rem;margin-bottom:1.2rem}
 .lede{max-width:44rem;font-size:clamp(1.3rem,2.6vw,2.2rem);line-height:1.2;letter-spacing:-.03em;font-weight:500}
 .eds{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3.4rem);padding:clamp(3rem,6vw,5rem) var(--pad) 0;max-width:62rem}
 .print{display:block;padding:.7rem .7rem 0;background:#fff;border:1px solid #e6e6e6;box-shadow:0 14px 30px -18px #0003;transform:rotate(var(--r));transition:transform .6s var(--ease);position:relative}
@@ -18,15 +18,15 @@
 .print img{width:100%;height:100%;object-fit:cover}
 .print .cap{display:block;padding:.85rem 0 .9rem;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .print .cap b{font-weight:400;color:#777}
-.print:hover .cap b{color:var(--accent)}
+.print:hover .cap b{color:#111}
 @media(max-width:700px){.eds{grid-template-columns:1fr;max-width:26rem;margin:0 auto}}
 .notify{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding:clamp(3rem,6vw,5rem) var(--pad) 0}
 .notify h2{font-weight:500;font-size:clamp(2rem,5vw,4.2rem);letter-spacing:-.045em;line-height:1}
 .nf{display:flex;gap:.8rem;align-items:flex-end;flex-wrap:wrap}
 .nf input{flex:1;min-width:14rem;font:inherit;border:0;border-bottom:1px solid var(--fg);padding:.7rem 0;background:transparent;border-radius:0}
 .nf input:focus{outline:0;border-color:var(--accent)}
-.nf button{padding:.9rem 1.4rem;background:var(--fg);color:#000}
-.nf button:hover{background:var(--accent);color:#111}
+.nf button{padding:.9rem 1.4rem;background:var(--fg);color:var(--bg)}
+.nf button:hover{background:#111;color:var(--bg)}
 .nf+p{color:var(--mute);margin-top:.8rem;font-size:.85rem}
 @media(max-width:800px){.notify{grid-template-columns:1fr;gap:1.4rem}}
 </style>
