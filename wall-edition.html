@@ -24,7 +24,7 @@
 <script src="data.js"></script>
 <script src="site.js"></script>
 <script>
-const w = WAMZ.wall.find(x => x.n === +new URLSearchParams(location.search).get('ed')) || WAMZ.wall[0];
+const w = WAMZ.wall.find(x => x.ids && x.n === +new URLSearchParams(location.search).get('ed')) || WAMZ.wall.find(x => x.ids);
 const t = "Wamz's Wall Edition " + w.n;
 document.getElementById('t').textContent = t; document.title = t + ' — Shot by Wamz';
 const rot = [-2.4, 1.8, -1.2, 2.6, -2, 1.4, -1.6];

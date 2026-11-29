@@ -17,10 +17,12 @@
 
   document.body.insertAdjacentHTML('afterbegin', `
   <header class="hd">
-    <button class="side" id="menuBtn" aria-expanded="false" aria-controls="menu"><i></i><span>Galleries</span></button>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><b></b><b></b></button>
-    <nav class="mid" aria-label="Main"><a href="wall.html">Wall</a> / <a href="clothing.html">Clothing</a> / <a href="events.html">Events</a> / <a href="campaigns.html">Campaigns</a></nav>
-    <a class="side" href="book.html"><span>Book</span><i></i></a>
+    <a class="logo" href="index.html" aria-label="Shot by Wamz — home">W</a>
+    <div class="right">
+      <nav class="mid" aria-label="Main"><a href="wall.html">Wall</a><a href="clothing.html">Clothing</a><a href="events.html">Events</a><a href="campaigns.html">Campaigns</a></nav>
+      <a class="bookbtn" href="book.html">Book</a>
+    </div>
   </header>
   <div class="menu" id="menu" aria-label="Menu">
     ${links.map(l => `<a href="${l[0]}">${l[1]}</a>`).join('')}
@@ -50,9 +52,9 @@
   clock(); setInterval(clock, 15000);
 
   /* menu */
-  const btn = document.getElementById('menuBtn'), menu = document.getElementById('menu'), burger = document.getElementById('burger');
-  const tog = o => { menu.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); burger.setAttribute('aria-expanded', o); btn.querySelector('span').textContent = o ? 'Close' : 'Galleries'; };
-  btn.onclick = burger.onclick = () => tog(!menu.classList.contains('open'));
+  const menu = document.getElementById('menu'), burger = document.getElementById('burger');
+  const tog = o => { menu.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); };
+  burger.onclick = () => tog(!menu.classList.contains('open'));
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => tog(false)));
   addEventListener('keydown', e => { if (e.key === 'Escape') tog(false); });
 
