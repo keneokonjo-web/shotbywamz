@@ -18,7 +18,7 @@
   document.body.insertAdjacentHTML('afterbegin', `
   <header class="hd">
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><b></b><b></b></button>
-    <a class="logo" href="index.html" aria-label="Shot by Wamz — home">W</a>
+    <a class="logo" href="index.html" aria-label="Shot by Wamz — home"><img src="img/logo-eye.png" alt="Shot by Wamz"></a>
     <div class="right">
       <nav class="mid" aria-label="Main"><a href="wall.html">Wall</a><a href="clothing.html">Clothing</a><a href="events.html">Events</a><a href="campaigns.html">Campaigns</a></nav>
       <a class="bookbtn" href="book.html">Book</a>
@@ -35,12 +35,12 @@
     <div class="cols mono">
       <div><h4>Lagos</h4><span id="clock">—</span></div>
       <div><h4>Galleries</h4><ul><li><a href="wall.html">Wamz's Wall</a></li><li><a href="clothing.html">Clothing Brands</a></li><li><a href="events.html">Events</a></li><li><a href="campaigns.html">Campaigns</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li>hello@shotbywamz.com</li><li>+234 000 000 0000</li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:fafa4prezo@gmail.com">fafa4prezo@gmail.com</a></li></ul></div>
       <div><h4>Follow</h4><ul><li><a href="https://instagram.com/_sh0tbywamz" target="_blank" rel="noopener">Instagram — _sh0tbywamz</a></li><li><a href="https://snapchat.com/add/wamz.tn" target="_blank" rel="noopener">Snapchat — wamz.tn</a></li></ul></div>
     </div>
     <div class="giant" aria-hidden="true">WAMZ</div>
   </footer>
-  <p class="fine mono">© <span id="yr"></span> Shot by Wamz · Lagos, Nigeria · placeholder contact details</p>
+  <p class="fine mono">© <span id="yr"></span> Shot by Wamz · Lagos, Nigeria</p>
   <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
     <div class="lb-top mono"><span id="lbCap"></span><button id="lbClose" class="mono">Close ✕</button></div>
     <div class="lb-img"><img id="lbImg" alt=""></div>
